@@ -1,0 +1,162 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header {
+    background: #FFDADA;
+    height: 70px;
+    width: 100%;
+    margin: 0;
+    padding-top: 40px;
+    position: relative;
+}
+
+.menu-element {
+    margin-left: 100px;
+    display: inline;
+}
+
+.menu-element:nth-child(3) {
+    position: absolute;
+    right: 15%;
+}
+
+.menu-element:nth-child(1) {
+    margin-left: 10%;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.table {
+    margin-top: 20px;
+    position: relative;
+    width: 80%;
+    border-collapse: collapse;
+}
+
+.table th, td {
+    margin: 0;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 5px;
+    text-align: center;
+    height: 30px;
+}
+
+.table th {
+    border: 2px solid black;
+}
+
+.table tfoot td {
+    border-bottom: 2px solid black;
+}
+
+.table tfoot td:nth-child(1) {
+    border-bottom: 2px solid black;
+    border-left: 2px solid black;
+    border-right: 1px solid black;
+}
+
+.table tfoot td:nth-child(2) {
+    border-right: 1px solid black;
+}
+
+.table tfoot td:nth-child(3) {
+    border-bottom: 2px solid black;
+    border-right: 2px solid black;
+}
+
+.table tbody td:nth-child(1) {
+    border-left: 2px solid black;
+    border-right: 1px solid black;
+}
+
+.table tbody td:nth-child(2) {
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+}
+
+.table tbody td:nth-child(3) {
+    border-left: 1px solid black;
+    border-right: 2px solid black;
+}
+
+
+.select-no-complete {
+    background: #FFDADA;
+    border: none;
+}
+
+.select-complete {
+    background: #D0FFBA;
+    border: none;
+}
+
+.remove {
+    background: #FFFEBACC;
+    border: none;
+}
+
+.date-lose {
+    color: #FF0000;
+}
+
+
+.state-list {
+    margin-top: 9px;
+    width: 174px;
+    height: 28px;
+}
+
+.tde {
+    position: absolute;
+    border: none;
+
+}
+
+.trash-container {
+    display: flex;
+    background: #FFDADA;
+    margin-left: 10px;
+    height: 30px;
+    width: 30px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    
+}
+
+.trash-container:hover {
+    border: 2px solid black;
+}
+
+.add-button {
+    width: 193px;
+    height: 48px;
+    margin-top: 50px;
+    border-radius: 10px;
+    background: #FFDADA;
+    border: none;
+    transition: 0.3s ease;
+}
+.add-button:hover {
+    border: 2px solid black;
+    transform: scale(1.1);
+}
+
+.add-form-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+    background: rgba(16, 16, 16, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
